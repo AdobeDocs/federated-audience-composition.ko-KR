@@ -7,9 +7,9 @@ TQID: https://experienceleague.adobe.com/hyCx0law7owYRhatvfX4o9OJQkd0pYEaj47iLi5
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: 062f7f55aafbbe5999c1a0d31ddea542f9b4b75d
+source-git-commit: 77c68f4582cea830886d74a9834a73690a7f377e
 workflow-type: tm+mt
-source-wordcount: '5480'
+source-wordcount: '5559'
 ht-degree: 37%
 ---
 # 활동 개요
@@ -427,6 +427,8 @@ Federated Audience Composition 대상에 대한 연결을 구성한 경우 데�
 매핑을 추가한 후 기본 ID 및 네임스페이스를 선택하여 데이터베이스에서 타겟팅된 프로필을 식별할 수 있습니다. 기본 ID 필드는 프로필을 식별하는 데 사용되며 ID 네임스페이스는 ID를 식별하는 데 핵심 역할을 합니다.
 
 또한 대상에 대한 데이터 만료를 설정할 수 있습니다. 데이터 만료는 대상 멤버십이 만료되는 일 수를 결정합니다. 데이터 만료 기간은 1~3,650일(10년)일 수 있습니다. 기본적으로 이 값은 30으로 설정됩니다.
+
+대상을 저장한 후 외부 대상 API를 사용하여 데이터 만료 날짜를 연장하는 등 외부 대상의 속성을 업데이트할 수 있습니다. 만료 날짜를 확장하여 현재 만료 날짜 이후에 대상 데이터를 유지합니다. 자세한 내용은 [외부 대상 업데이트](https://experienceleague.adobe.com/ko/docs/experience-platform/segmentation/api/external-audiences#update-audience) 및 [외부 대상에 대한 데이터 만료 확장](https://experienceleague.adobe.com/ko/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration)을 참조하십시오.
 
 +++
 
