@@ -428,7 +428,7 @@ Federated Audience Composition 대상에 대한 연결을 구성한 경우 데�
 
 또한 대상에 대한 데이터 만료를 설정할 수 있습니다. 데이터 만료는 대상 멤버십이 만료되는 일 수를 결정합니다. 데이터 만료 기간은 1~3,650일(10년)일 수 있습니다. 기본적으로 이 값은 30으로 설정됩니다.
 
-대상을 저장한 후 외부 대상 API를 사용하여 데이터 만료 날짜를 연장하는 등 외부 대상의 속성을 업데이트할 수 있습니다. 만료 날짜를 확장하여 현재 만료 날짜 이후에 대상 데이터를 유지합니다. 자세한 내용은 [외부 대상 업데이트](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#update-audience) 및 [외부 대상에 대한 데이터 만료 확장](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration)을 참조하십시오.
+대상을 저장한 후 외부 대상 API를 사용하여 데이터 만료 날짜를 연장하는 등 외부 대상의 속성을 업데이트할 수 있습니다. 만료 날짜를 확장하여 현재 만료 날짜 이후에 대상 데이터를 유지합니다. 자세한 내용은 [외부 대상 업데이트](https://experienceleague.adobe.com/ko/docs/experience-platform/segmentation/api/external-audiences#update-audience) 및 [외부 대상에 대한 데이터 만료 확장](https://experienceleague.adobe.com/ko/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration)을 참조하십시오.
 
 +++
 
@@ -517,7 +517,7 @@ Federated Audience Composition 대상에 대한 연결을 구성한 경우 데�
 
 >[!IMPORTANT]
 >
->선택한 데이터 집합에 업데이트를 사용하도록 **설정하지 않은**&#x200B;경우 데이터는 **대체**&#x200B;됩니다. 데이터 세트에 대한 업데이트를 활성화하는 방법에 대해 알아보려면 [업데이트 사용 안내서](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/enable-upsert)를 읽어 보십시오.
+>선택한 데이터 집합에 업데이트를 사용하도록 **설정하지 않은**&#x200B;경우 데이터는 **대체**&#x200B;됩니다. 데이터 세트에 대한 업데이트를 활성화하는 방법에 대해 알아보려면 [업데이트 사용 안내서](https://experienceleague.adobe.com/ko/docs/experience-platform/catalog/datasets/enable-upsert)를 읽어 보십시오.
 
 **[!UICONTROL 필드 저장]** 활동을 컴포지션에 추가한 후 활동에 레이블을 지정하고 사용할 Adobe Experience Platform 스키마를 선택할 수 있습니다. 스키마는 표준 스키마 또는 관계형 스키마일 수 있습니다.
 
