@@ -1,13 +1,11 @@
 ---
 title: 비공개 연결을 사용하여 Federated Audience Composition에 연결
 description: 비공개 연결을 사용하여 Federated Audience Composition을 설정하고 연결하는 방법에 대해 알아봅니다. 여기에는 PrivateLink 또는 사이트 간 VPN이 포함됩니다.
-source-git-commit: c4096e842caf383dee2e43bc80e18e1ac2036faf
+source-git-commit: 859e692aa812cd1784b0aeeeb1002b6ec7beada0
 workflow-type: tm+mt
-source-wordcount: '1634'
-ht-degree: 0%
-
+source-wordcount: '1600'
+ht-degree: 1%
 ---
-
 
 # Federated Audience Composition에 대한 비공개 연결
 
@@ -122,7 +120,7 @@ Azure VPN 게이트웨이 및 Databricks 개인 끝점을 설정한 후에는 Ad
 
 이제 Azure VNet Gateway에서 VPN 터널을 구성할 수 있습니다. 자세한 내용은 [VPN 게이트웨이를 사용하여 AWS 및 Azure 연결](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-howto-aws-bgp)을 참조하세요.
 
-### Google Cloud 플랫폼 {#databricks-gcp}
+### Google 클라우드 플랫폼 {#databricks-gcp}
 
 사이트 간 VPN은 Adobe에서 Google Cloud Platform의 Databricks 작업 영역으로 안전하게 연결하는 데 사용됩니다. 데이터를 Google에 안전하게 전송하기 위해 VPN 터널을 설정하려면 Adobe Cloud Platform 고가용성 VPN 게이트웨이 및 클라우드 라우터를 설정해야 합니다.
 
@@ -146,8 +144,10 @@ Azure 가상 네트워크 게이트웨이 및 Synapse 개인 끝점을 설정한
 
 Google Big Query와 연결하려면 먼저 Google Cloud Platform 고가용성 VPN 게이트웨이 및 클라우드 라우터를 만들어야 합니다.
 
-GCP HA VPN 게이트웨이 및 클라우드 라우터를 설정한 후에는 Adobe 고객 지원 센터 담당자에게 다음 세부 정보를 공유하십시오. **GCP HA VPN 게이트웨이**, **PSC(Private Service Connect) IP** 및 **ASN(Autonomous System Number)**.
+GCP HA VPN 게이트웨이 및 클라우드 라우터를 설정한 후에는 Adobe 고객 지원 센터 담당자에게 다음 세부 사항을 공유하십시오.
 
-이러한 세부 사항을 통해 Adobe은 연결에 필요한 VPN 터널을 설정할 수 있습니다. VPN 터널을 설정한 후 Adobe은 **VPN 터널 공용 및 개인 IP 주소**, **미리 공유한 키**&#x200B;와 **자동 시스템 번호**&#x200B;를 제공합니다.
+* GCP HA VPN 게이트웨이 세부 정보
+* PSC(Private Service Connect) IP 주소
+* ASN(Autonomous System Number)
 
-이제 Google Cloud Platform 계정에서 VPN 터널을 구성할 수 있습니다. 자세한 내용은 [HA VPN 연결 만들기 안내서](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws)를 참조하십시오.
+이제 Google Cloud Platform 계정에서 VPN 터널을 구성할 수 있습니다. 자세한 내용은 [HA VPN 연결 만들기 안내서](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws)에 대한 Google Cloud 설명서를 참조하십시오.
